@@ -1,0 +1,116 @@
+{
+ "protocol": "passage recall@k, HippoRAG 2 gold passages, no model keys",
+ "runs": [
+  {
+   "dataset": "musique",
+   "questions": 1000,
+   "passages": 11656,
+   "index_build_s": 1644.6,
+   "gold_passages_not_in_corpus": 0,
+   "entities": 55296,
+   "facts": 82858,
+   "synonym_edges": 219322,
+   "systems": {
+    "keyword": {
+     "recall@2": 35.2,
+     "recall@5": 45.6,
+     "ms_per_query": 102.6
+    },
+    "vector": {
+     "recall@2": 8.6,
+     "recall@5": 11.2,
+     "ms_per_query": 78.1
+    },
+    "hybrid": {
+     "recall@2": 27.0,
+     "recall@5": 41.5,
+     "ms_per_query": 144.3
+    },
+    "graph": {
+     "recall@2": 6.2,
+     "recall@5": 10.8,
+     "ms_per_query": 236.0
+    },
+    "hybrid_graph": {
+     "recall@2": 15.3,
+     "recall@5": 18.4,
+     "ms_per_query": 329.6
+    }
+   }
+  },
+  {
+   "dataset": "2wikimultihopqa",
+   "questions": 1000,
+   "passages": 6119,
+   "index_build_s": 613.3,
+   "gold_passages_not_in_corpus": 0,
+   "entities": 32425,
+   "facts": 43902,
+   "synonym_edges": 85458,
+   "systems": {
+    "keyword": {
+     "recall@2": 57.8,
+     "recall@5": 67.0,
+     "ms_per_query": 78.8
+    },
+    "vector": {
+     "recall@2": 30.3,
+     "recall@5": 37.1,
+     "ms_per_query": 35.1
+    },
+    "hybrid": {
+     "recall@2": 49.1,
+     "recall@5": 63.0,
+     "ms_per_query": 95.0
+    },
+    "graph": {
+     "recall@2": 20.5,
+     "recall@5": 37.8,
+     "ms_per_query": 127.5
+    },
+    "hybrid_graph": {
+     "recall@2": 41.6,
+     "recall@5": 50.1,
+     "ms_per_query": 196.9
+    }
+   }
+  },
+  {
+   "dataset": "hotpotqa",
+   "questions": 1000,
+   "passages": 9811,
+   "index_build_s": 1451.6,
+   "gold_passages_not_in_corpus": 0,
+   "entities": 55647,
+   "facts": 79987,
+   "synonym_edges": 220634,
+   "systems": {
+    "keyword": {
+     "recall@2": 58.5,
+     "recall@5": 75.2,
+     "ms_per_query": 111.5
+    },
+    "vector": {
+     "recall@2": 30.6,
+     "recall@5": 39.5,
+     "ms_per_query": 69.1
+    },
+    "hybrid": {
+     "recall@2": 48.3,
+     "recall@5": 67.2,
+     "ms_per_query": 142.2
+    },
+    "graph": {
+     "recall@2": 18.4,
+     "recall@5": 39.7,
+     "ms_per_query": 219.7
+    },
+    "hybrid_graph": {
+     "recall@2": 41.2,
+     "recall@5": 53.3,
+     "ms_per_query": 281.8
+    }
+   }
+  }
+ ]
+}

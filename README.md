@@ -208,7 +208,19 @@ Retrieval numbers (top-k, RRF weights, PageRank damping, synonym threshold, grap
 
 **How to read this.** These questions are short and share words with their documents, and without a semantic embedder the "vector" signal is lexical too. So plain BM25 wins here, and adding the graph (built by a rule-based extractor) costs recall. That matches what HippoRAG's authors report: the graph helps multi-hop questions with good embeddings and an LLM extractor, not keyword look-ups on a small corpus. Set `EMBEDDING_*` and `LLM_*`, then re-run `make eval` to measure that setup. The extractive answer writer is a fallback. Its key-fact score is low because it quotes sentences rather than composing an answer.
 
-This repository has **not** yet been run on the multi-hop benchmarks (MuSiQue, 2WikiMultiHopQA, HotpotQA), so it makes no claim against HippoRAG 2's or WeKnora's published numbers.
+### Multi-hop benchmark
+
+`scripts/bench_multihop.py` runs the app as it ships, with no model keys, on the three multi-hop sets used by HippoRAG 2. Each set has 1,000 questions over the corpora the HippoRAG authors publish, and the metric is passage recall@k with gold passages chosen as in HippoRAG's `main.py`. It does real ingestion into Postgres and calls the unchanged `retrieval.search`. Only the synonym step is computed in bulk with NumPy, and it is checked against the original before every run. Results: [docs/BENCHMARK_MULTIHOP.json](docs/BENCHMARK_MULTIHOP.json).
+
+| Mode | MuSiQue R@2 / R@5 | 2Wiki R@2 / R@5 | HotpotQA R@2 / R@5 | ms per query |
+|---|---|---|---|---|
+| Keyword (BM25) | **35.2** / **45.6** | **57.8** / **67.0** | **58.5** / **75.2** | 79–112 |
+| Hybrid (WeKnora) | 27.0 / 41.5 | 49.1 / 63.0 | 48.3 / 67.2 | 95–144 |
+| Hybrid + graph (default) | 15.3 / 18.4 | 41.6 / 50.1 | 41.2 / 53.3 | 197–330 |
+| Vector | 8.6 / 11.2 | 30.3 / 37.1 | 30.6 / 39.5 | 35–78 |
+| Graph (HippoRAG 2) | 6.2 / 10.8 | 20.5 / 37.8 | 18.4 / 39.7 | 128–236 |
+
+Without keys, keyword search wins on every set, and the default mode (hybrid + graph) is well below it. The graph is built by a rule-based extractor and the vectors are lexical hashes, so these numbers are far below HippoRAG 2's published results with an LLM and neural embeddings. Indexing took 10–27 minutes per set on one machine (6,119–11,656 passages). This run is not a claim against HippoRAG 2's or WeKnora's published numbers.
 
 ## Security and permissions
 
