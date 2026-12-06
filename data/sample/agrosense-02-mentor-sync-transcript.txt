@@ -1,0 +1,10 @@
+AgroSense mentor sync — 15 July 2026 (transcript)
+SAMPLE DATA — fictional.
+Attendees: Nila Varadan, Karthik S, Dr. Arun Prakash, Joel Thomas
+
+Nila Varadan: We need to choose the radio for the farm nodes before the pilot.
+Karthik S: NB-IoT needs a SIM for every node, and coverage is patchy near the river farms.
+Dr. Arun Prakash: LoRa with one gateway per cluster is cheaper, and you control the coverage yourselves.
+Nila Varadan: Decision: we will use LoRa for the node-to-gateway links and 4G only on the gateway, because NB-IoT coverage is unreliable and a SIM per node costs too much.
+Joel Thomas: Keep the farmer app simple. Show only "irrigate" or "wait".
+Karthik S: Action: I will finalise the gateway power design with a 60 W solar panel.

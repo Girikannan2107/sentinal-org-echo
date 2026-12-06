@@ -1,0 +1,10 @@
+VitalLink mentor review — 20 November 2025 (transcript)
+SAMPLE DATA — fictional.
+Attendees: Dr. Sara Joseph, Vignesh Kumar, Dr. Arun Prakash
+
+Dr. Arun Prakash: How is the pilot going in the five PHCs?
+Dr. Sara Joseph: Four PHCs are live. Nurses like the dashboard. We also want to add AI cough screening: the wearable records a cough and a model flags possible tuberculosis.
+Vignesh Kumar: We have collected about 1,200 labelled cough clips with the district TB unit.
+Dr. Arun Prakash: Clinic audio is noisy. Test the accuracy in real wards before you promise anything to the district.
+Dr. Sara Joseph: Decision: we will run a six-week cough screening trial in two PHCs and decide in February whether to continue.
+Vignesh Kumar: Action: I will build the recording firmware for the trial.

@@ -1,0 +1,8 @@
+PayKirana mentor review — 20 May 2026 (transcript)
+SAMPLE DATA — fictional.
+Attendees: Rahul Menon, Kavitha Sundar
+
+Rahul Menon: The CrediLink integration went live last week. The pilot is running with 80 stores.
+Kavitha Sundar: Good. What did we learn from the Northbank delay?
+Rahul Menon: Lesson: get sandbox access in writing, with a date, before building on a partner API.
+Kavitha Sundar: Write that down for the hub so the next cohort does not repeat it.

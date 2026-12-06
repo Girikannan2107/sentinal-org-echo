@@ -1,0 +1,9 @@
+Maker lab access review — 3 November 2026 (transcript)
+SAMPLE DATA — fictional.
+Attendees: Priya Raman, Meera Iyer, Suresh Babu
+
+Priya Raman: With the paper sign-in register we cannot tell who was in the maker lab after hours.
+Suresh Babu: Decision: biometric access replaces the paper register for the maker lab.
+Suresh Babu: It takes effect on 15 November 2026 and supersedes lab rule LAB-3.
+Priya Raman: Action: Meera Iyer to email every founder the biometric enrolment steps by Friday.
+Suresh Babu: Action: I will install the readers by 12 November 2026.

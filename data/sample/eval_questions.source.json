@@ -1,0 +1,29 @@
+{
+  "label": "SAMPLE evaluation set for the SAMPLE dataset. 'split' separates the questions used while tuning (tune) from those only run at the end (held_out).",
+  "questions": [
+    {"id": "q01", "split": "tune", "as": "manager", "question": "Why did PayKirana switch away from Northbank?", "expect_docs": ["paykirana-04-board-note-switch-to-credilink.md"], "must_include": ["sandbox"], "answerable": true},
+    {"id": "q02", "split": "tune", "as": "manager", "question": "What did PayKirana originally decide about credit lines, and is it still current?", "expect_docs": ["paykirana-01-decision-northbank-api.md", "paykirana-04-board-note-switch-to-credilink.md"], "must_include": ["Northbank", "superseded"], "answerable": true},
+    {"id": "q03", "split": "tune", "as": "mentor", "question": "How did VitalLink fix the telemetry dropouts at night?", "expect_docs": ["vitallink-04-field-report-telemetry-fix.docx"], "must_include": ["watchdog"], "answerable": true},
+    {"id": "q04", "split": "tune", "as": "manager", "question": "Why was the AI cough screening feature abandoned?", "expect_docs": ["vitallink-03-cough-screening-retrospective.md"], "must_include": ["61%"], "answerable": true},
+    {"id": "q05", "split": "tune", "as": "manager", "question": "Why did GreenHaul pause its pilot?", "expect_docs": ["greenhaul-03-pause-retrospective.docx", "greenhaul-02-grant-not-renewed.eml"], "must_include": ["grant"], "answerable": true},
+    {"id": "q06", "split": "tune", "as": "founder", "question": "Which radio did AgroSense choose for the farm nodes and why?", "expect_docs": ["agrosense-02-mentor-sync-transcript.txt"], "must_include": ["LoRa"], "answerable": true},
+    {"id": "q07", "split": "tune", "as": "manager", "question": "Why was the tutor marketplace stopped?", "expect_docs": ["learnloop-02-update-december-2025.txt"], "must_include": ["discontinued"], "answerable": true},
+    {"id": "q08", "split": "tune", "as": "manager", "question": "What is the weather on Mars?", "expect_docs": [], "must_include": [], "answerable": false},
+    {"id": "q09", "split": "tune", "as": "founder", "question": "Why did the angel syndicate withdraw PayKirana's term sheet?", "expect_docs": [], "must_include": [], "answerable": false, "note": "only in a private PayKirana document; the AgroSense founder must not get it"},
+    {"id": "q10", "split": "tune", "as": "manager", "question": "How many kirana stores are in the PayKirana pilot?", "expect_docs": ["paykirana-03-update-march-2026.md", "paykirana-02-pilot-plan.eml", "paykirana-05-mentor-review-transcript.txt"], "must_include": ["80"], "answerable": true},
+    {"id": "q11", "split": "tune", "as": "manager", "question": "What lesson did the hub learn at the Demo Day retrospective?", "expect_docs": ["hub-03-demo-day-retro-transcript.txt"], "must_include": ["metrics"], "answerable": true},
+    {"id": "q12", "split": "tune", "as": "manager", "question": "What changed in the state EV subsidy policy?", "expect_docs": ["hub-02-policy-update-ev-subsidy.md"], "must_include": ["25%"], "answerable": true},
+    {"id": "h01", "split": "held_out", "as": "manager", "question": "Why did VitalLink choose LoRa instead of Wi-Fi?", "expect_docs": ["vitallink-01-kickoff-review.md"], "must_include": ["Wi-Fi"], "answerable": true},
+    {"id": "h02", "split": "held_out", "as": "manager", "question": "What was the root cause of the night-time data gaps at the PHCs?", "expect_docs": ["vitallink-04-field-report-telemetry-fix.docx"], "must_include": ["battery"], "answerable": true},
+    {"id": "h03", "split": "held_out", "as": "founder", "question": "How did LearnLoop improve student engagement?", "expect_docs": ["learnloop-03-engagement-report.md"], "must_include": ["reminders"], "answerable": true},
+    {"id": "h04", "split": "held_out", "as": "manager", "question": "What should a startup do before building on a partner API?", "expect_docs": ["paykirana-05-mentor-review-transcript.txt"], "must_include": ["sandbox"], "answerable": true},
+    {"id": "h05", "split": "held_out", "as": "founder", "question": "What did the mentor council agree about decision records?", "expect_docs": [], "must_include": [], "answerable": false, "note": "hub-04 is shared with mentors and the manager only"},
+    {"id": "h06", "split": "held_out", "as": "manager", "question": "What did the mentor council agree about decision records?", "expect_docs": ["hub-04-mentor-council-notes.md"], "must_include": ["one week"], "answerable": true},
+    {"id": "h07", "split": "held_out", "as": "mentor", "question": "What battery do AgroSense gateways use?", "expect_docs": ["agrosense-03-update-september-2026.md"], "must_include": ["7 Ah"], "answerable": true},
+    {"id": "h08", "split": "held_out", "as": "manager", "question": "What reusable assets did the cough screening trial leave behind?", "expect_docs": ["vitallink-03-cough-screening-retrospective.md"], "must_include": ["cough clips"], "answerable": true},
+    {"id": "h09", "split": "held_out", "as": "manager", "question": "What is the capital of Atlantis?", "expect_docs": [], "must_include": [], "answerable": false},
+    {"id": "h10", "split": "held_out", "as": "manager", "question": "What data completeness did AgroSense reach in October?", "expect_docs": ["agrosense-04-pilot-metrics-october.csv"], "must_include": ["83%"], "answerable": true},
+    {"id": "h11", "split": "held_out", "as": "manager", "question": "What did GreenHaul learn about vehicle-heavy pilots?", "expect_docs": ["greenhaul-03-pause-retrospective.docx"], "must_include": ["grant"], "answerable": true},
+    {"id": "h12", "split": "held_out", "as": "founder", "question": "Who mentors AgroSense?", "expect_docs": ["hub-01-programme-handbook.md", "agrosense-01-onboarding-brief.md", "agrosense-02-mentor-sync-transcript.txt"], "must_include": ["Arun"], "answerable": true}
+  ]
+}

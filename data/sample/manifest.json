@@ -1,0 +1,532 @@
+{
+ "label": "SAMPLE DATA — every startup, person, bank, policy and number here is fictional.",
+ "hub": {
+  "name": "Incubation Hub",
+  "unit": "College Incubation Centre"
+ },
+ "cohorts": [
+  {
+   "name": "Cohort 4",
+   "from": "2025-06-01",
+   "to": "2026-05-31"
+  },
+  {
+   "name": "Cohort 5",
+   "from": "2026-01-01",
+   "to": null
+  }
+ ],
+ "startups": [
+  {
+   "name": "VitalLink",
+   "cohort": "Cohort 4",
+   "sector": "Healthtech · remote vitals for rural PHCs",
+   "status": "active",
+   "contact": "Vignesh Kumar (hardware lead)",
+   "summary": "Low-cost vitals kits for primary health centres; LoRa wearables to a solar GSM gateway."
+  },
+  {
+   "name": "LearnLoop",
+   "cohort": "Cohort 4",
+   "sector": "Edtech · peer learning",
+   "status": "active",
+   "contact": "Ananya Rao (founder)",
+   "summary": "Study circles and peer tutors for engineering students."
+  },
+  {
+   "name": "GreenHaul",
+   "cohort": "Cohort 4",
+   "sector": "Cleantech logistics · EV cold chain",
+   "status": "paused",
+   "contact": "Farhan Ali (founder)",
+   "summary": "Refrigerated electric delivery of produce from FPOs to retailers."
+  },
+  {
+   "name": "AgroSense",
+   "cohort": "Cohort 5",
+   "sector": "Agritech · IoT soil sensing",
+   "status": "active",
+   "contact": "Nila Varadan (founder)",
+   "summary": "Soil moisture sensor nodes over LoRa to solar gateways for smallholder farms."
+  },
+  {
+   "name": "PayKirana",
+   "cohort": "Cohort 5",
+   "sector": "Fintech · kirana credit",
+   "status": "active",
+   "contact": "Rahul Menon (founder)",
+   "summary": "Digital ledger and credit lines for kirana stores."
+  }
+ ],
+ "users": [
+  {
+   "username": "manager",
+   "full_name": "Priya Raman",
+   "role": "manager",
+   "title": "Programme Manager",
+   "startups": [],
+   "demo": true
+  },
+  {
+   "username": "admin",
+   "full_name": "Hub IT Admin",
+   "role": "admin",
+   "title": "Platform Administrator",
+   "startups": [],
+   "demo": true
+  },
+  {
+   "username": "mentor",
+   "full_name": "Dr. Arun Prakash",
+   "role": "mentor",
+   "title": "Mentor · IoT & hardware",
+   "startups": [
+    "AgroSense",
+    "VitalLink"
+   ],
+   "demo": true
+  },
+  {
+   "username": "kavitha",
+   "full_name": "Kavitha Sundar",
+   "role": "mentor",
+   "title": "Mentor · fintech & GTM",
+   "startups": [
+    "PayKirana",
+    "GreenHaul"
+   ]
+  },
+  {
+   "username": "joel",
+   "full_name": "Joel Thomas",
+   "role": "mentor",
+   "title": "Mentor · product & edtech",
+   "startups": [
+    "LearnLoop",
+    "AgroSense"
+   ]
+  },
+  {
+   "username": "founder",
+   "full_name": "Nila Varadan",
+   "role": "founder",
+   "title": "Founder · AgroSense",
+   "startups": [
+    "AgroSense"
+   ],
+   "demo": true
+  },
+  {
+   "username": "paykirana",
+   "full_name": "Rahul Menon",
+   "role": "founder",
+   "title": "Founder · PayKirana",
+   "startups": [
+    "PayKirana"
+   ],
+   "demo": true
+  },
+  {
+   "username": "vitallink",
+   "full_name": "Dr. Sara Joseph",
+   "role": "founder",
+   "title": "Founder · VitalLink",
+   "startups": [
+    "VitalLink"
+   ]
+  },
+  {
+   "username": "learnloop",
+   "full_name": "Ananya Rao",
+   "role": "founder",
+   "title": "Founder · LearnLoop",
+   "startups": [
+    "LearnLoop"
+   ]
+  },
+  {
+   "username": "greenhaul",
+   "full_name": "Farhan Ali",
+   "role": "founder",
+   "title": "Founder · GreenHaul",
+   "startups": [
+    "GreenHaul"
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "file": "seed/vitallink-01-kickoff-review.md",
+   "title": "VitalLink — Cohort 4 kickoff review",
+   "startup": "VitalLink",
+   "owner": "vitallink",
+   "author": "Dr. Sara Joseph",
+   "visibility": "programme",
+   "date": "2025-08-14"
+  },
+  {
+   "file": "seed/vitallink-02-mentor-review-transcript.txt",
+   "title": "VitalLink mentor review (transcript)",
+   "startup": "VitalLink",
+   "owner": "vitallink",
+   "author": "Dr. Sara Joseph",
+   "visibility": "shared",
+   "date": "2025-11-20"
+  },
+  {
+   "file": "seed/vitallink-03-cough-screening-retrospective.md",
+   "title": "Cough screening trial — retrospective",
+   "startup": "VitalLink",
+   "owner": "vitallink",
+   "author": "Vignesh Kumar",
+   "visibility": "programme",
+   "date": "2026-02-18"
+  },
+  {
+   "file": "seed/vitallink-04-field-report-telemetry-fix.docx",
+   "title": "Field report: vitals telemetry dropouts at night — root cause and fix",
+   "startup": "VitalLink",
+   "owner": "vitallink",
+   "author": "Vignesh Kumar",
+   "visibility": "programme",
+   "date": "2026-05-28"
+  },
+  {
+   "file": "seed/vitallink-05-update-june-2026.md",
+   "title": "VitalLink — June 2026 update",
+   "startup": "VitalLink",
+   "owner": "vitallink",
+   "author": "Dr. Sara Joseph",
+   "visibility": "programme",
+   "date": "2026-06-10"
+  },
+  {
+   "file": "seed/agrosense-01-onboarding-brief.md",
+   "title": "AgroSense — Cohort 5 onboarding brief",
+   "startup": "AgroSense",
+   "owner": "founder",
+   "author": "Nila Varadan",
+   "visibility": "programme",
+   "date": "2026-02-05"
+  },
+  {
+   "file": "seed/agrosense-02-mentor-sync-transcript.txt",
+   "title": "AgroSense mentor sync (transcript)",
+   "startup": "AgroSense",
+   "owner": "founder",
+   "author": "Nila Varadan",
+   "visibility": "shared",
+   "date": "2026-07-15"
+  },
+  {
+   "file": "seed/agrosense-03-update-september-2026.md",
+   "title": "AgroSense — September 2026 update",
+   "startup": "AgroSense",
+   "owner": "founder",
+   "author": "Nila Varadan",
+   "visibility": "shared",
+   "date": "2026-09-02"
+  },
+  {
+   "file": "seed/agrosense-04-pilot-metrics-october.csv",
+   "title": "AgroSense pilot metrics — October 2026",
+   "startup": "AgroSense",
+   "owner": "founder",
+   "author": "Nila Varadan",
+   "visibility": "programme",
+   "date": "2026-10-12"
+  },
+  {
+   "file": "seed/paykirana-01-decision-northbank-api.md",
+   "title": "PayKirana — decision record: credit lines through Northbank's API",
+   "startup": "PayKirana",
+   "owner": "paykirana",
+   "author": "Rahul Menon",
+   "visibility": "shared",
+   "date": "2026-01-22"
+  },
+  {
+   "file": "seed/paykirana-02-pilot-plan.eml",
+   "title": "Email: pilot plan for Coimbatore",
+   "startup": "PayKirana",
+   "owner": "paykirana",
+   "author": "Rahul Menon",
+   "visibility": "shared",
+   "date": "2026-03-03"
+  },
+  {
+   "file": "seed/paykirana-03-update-march-2026.md",
+   "title": "PayKirana — March 2026 update",
+   "startup": "PayKirana",
+   "owner": "paykirana",
+   "author": "Rahul Menon",
+   "visibility": "shared",
+   "date": "2026-03-10"
+  },
+  {
+   "file": "seed/paykirana-04-board-note-switch-to-credilink.md",
+   "title": "PayKirana — board note: switch to a UPI credit aggregator",
+   "startup": "PayKirana",
+   "owner": "paykirana",
+   "author": "Rahul Menon",
+   "visibility": "programme",
+   "date": "2026-04-09"
+  },
+  {
+   "file": "seed/paykirana-05-mentor-review-transcript.txt",
+   "title": "PayKirana mentor review (transcript)",
+   "startup": "PayKirana",
+   "owner": "paykirana",
+   "author": "Rahul Menon",
+   "visibility": "programme",
+   "date": "2026-05-20"
+  },
+  {
+   "file": "seed/paykirana-06-private-angel-round-notes.md",
+   "title": "Private — angel round notes",
+   "startup": "PayKirana",
+   "owner": "paykirana",
+   "author": "Rahul Menon",
+   "visibility": "private",
+   "date": "2026-06-30"
+  },
+  {
+   "file": "seed/learnloop-01-kickoff.md",
+   "title": "LearnLoop — Cohort 4 kickoff",
+   "startup": "LearnLoop",
+   "owner": "learnloop",
+   "author": "Ananya Rao",
+   "visibility": "programme",
+   "date": "2025-07-01"
+  },
+  {
+   "file": "seed/learnloop-02-update-december-2025.txt",
+   "title": "LearnLoop update — December 2025",
+   "startup": "LearnLoop",
+   "owner": "learnloop",
+   "author": "Ananya Rao",
+   "visibility": "programme",
+   "date": "2025-12-15"
+  },
+  {
+   "file": "seed/learnloop-03-engagement-report.md",
+   "title": "LearnLoop engagement report — connectivity drops in the evening",
+   "startup": "LearnLoop",
+   "owner": "learnloop",
+   "author": "Ananya Rao",
+   "visibility": "programme",
+   "date": "2026-03-18"
+  },
+  {
+   "file": "seed/greenhaul-01-kickoff.md",
+   "title": "GreenHaul — Cohort 4 kickoff",
+   "startup": "GreenHaul",
+   "owner": "greenhaul",
+   "author": "Farhan Ali",
+   "visibility": "programme",
+   "date": "2025-06-10"
+  },
+  {
+   "file": "seed/greenhaul-02-grant-not-renewed.eml",
+   "title": "Email: grant not renewed — pausing the pilot",
+   "startup": "GreenHaul",
+   "owner": "greenhaul",
+   "author": "Farhan Ali",
+   "visibility": "shared",
+   "date": "2025-10-28"
+  },
+  {
+   "file": "seed/greenhaul-03-pause-retrospective.docx",
+   "title": "GreenHaul pilot — pause retrospective",
+   "startup": "GreenHaul",
+   "owner": "greenhaul",
+   "author": "Farhan Ali",
+   "visibility": "programme",
+   "date": "2025-11-05"
+  },
+  {
+   "file": "seed/hub-01-programme-handbook.md",
+   "title": "Incubation Hub — programme handbook 2026",
+   "startup": null,
+   "owner": "manager",
+   "author": "Priya Raman",
+   "visibility": "programme",
+   "date": "2026-01-10"
+  },
+  {
+   "file": "seed/hub-02-policy-update-ev-subsidy.md",
+   "title": "Hub policy update — state EV subsidy reopened",
+   "startup": null,
+   "owner": "manager",
+   "author": "Priya Raman",
+   "visibility": "programme",
+   "date": "2026-10-20"
+  },
+  {
+   "file": "seed/hub-03-demo-day-retro-transcript.txt",
+   "title": "Demo Day 2026 retrospective (transcript)",
+   "startup": null,
+   "owner": "manager",
+   "author": "Priya Raman",
+   "visibility": "programme",
+   "date": "2026-08-05"
+  },
+  {
+   "file": "seed/hub-04-mentor-council-notes.md",
+   "title": "Mentor council notes — September 2026",
+   "startup": null,
+   "owner": "manager",
+   "author": "Priya Raman",
+   "visibility": "shared",
+   "date": "2026-09-15"
+  },
+  {
+   "file": "demo/agrosense-issue-morning-data-gaps.md",
+   "title": "Issue: sensor data gaps every morning",
+   "startup": "AgroSense",
+   "owner": "founder",
+   "author": "Karthik S",
+   "visibility": "shared",
+   "date": "2026-11-24",
+   "demo_live": true
+  },
+  {
+   "file": "demo/agrosense-idea-refrigerated-erickshaw.md",
+   "title": "Idea: refrigerated e-rickshaw collection for farm produce",
+   "startup": "AgroSense",
+   "owner": "founder",
+   "author": "Nila Varadan",
+   "visibility": "shared",
+   "date": "2026-12-01",
+   "demo_live": true
+  },
+  {
+   "file": "seed/hub-05-seed-fund-policy-sf-12.md",
+   "title": "Seed fund spending policy SF-12",
+   "startup": null,
+   "owner": "manager",
+   "author": "Priya Raman",
+   "visibility": "programme",
+   "date": "2026-01-12"
+  },
+  {
+   "file": "seed/hub-06-finance-review-chat-export.txt",
+   "title": "Finance review — chat export",
+   "startup": null,
+   "owner": "manager",
+   "author": "Priya Raman",
+   "visibility": "programme",
+   "date": "2026-10-27"
+  },
+  {
+   "file": "seed/hub-07-investor-crm-handover.md",
+   "title": "Investor CRM hand-over note",
+   "startup": null,
+   "owner": "manager",
+   "author": "Priya Raman",
+   "visibility": "programme",
+   "date": "2026-08-12"
+  },
+  {
+   "file": "seed/hub-08-lab-access-meeting-transcript.txt",
+   "title": "Maker lab access review (transcript)",
+   "startup": null,
+   "owner": "manager",
+   "author": "Priya Raman",
+   "visibility": "programme",
+   "date": "2026-11-03"
+  }
+ ],
+ "seed_actions": [
+  {
+   "as": "manager",
+   "action": "confirm_proposal",
+   "kind": "supersede",
+   "source_file": "seed/paykirana-04-board-note-switch-to-credilink.md",
+   "target_file": "seed/paykirana-01-decision-northbank-api.md",
+   "note": "Board note replaces the January decision."
+  },
+  {
+   "as": "manager",
+   "action": "publish_cemetery",
+   "source_file": "seed/vitallink-03-cough-screening-retrospective.md",
+   "note": "Confirmed with the founder."
+  },
+  {
+   "as": "manager",
+   "action": "publish_cemetery",
+   "source_file": "seed/greenhaul-03-pause-retrospective.docx",
+   "note": "Confirmed with the founder."
+  },
+  {
+   "as": "manager",
+   "action": "publish_cemetery",
+   "source_file": "seed/learnloop-02-update-december-2025.txt",
+   "note": "Stop confirmed; reason not recorded by the team."
+  },
+  {
+   "as": "paykirana",
+   "action": "propose_lesson",
+   "text": "Reconcile store ledgers with bank statements every month and automate it before any fundraise; quarterly manual reconciliation lets errors pile up and can cost a term sheet.",
+   "context": "Fintech fundraising due diligence"
+  },
+  {
+   "as": "manager",
+   "action": "approve_lesson",
+   "match": "Reconcile store ledgers"
+  }
+ ],
+ "expected": {
+  "supersedes": [
+   [
+    "seed/paykirana-04-board-note-switch-to-credilink.md",
+    "seed/paykirana-01-decision-northbank-api.md"
+   ]
+  ],
+  "contradictions": [
+   [
+    "seed/paykirana-02-pilot-plan.eml",
+    "seed/paykirana-03-update-march-2026.md"
+   ]
+  ],
+  "cemetery": [
+   {
+    "file": "seed/vitallink-03-cough-screening-retrospective.md",
+    "reason": "technical"
+   },
+   {
+    "file": "seed/greenhaul-03-pause-retrospective.docx",
+    "reason": "funding"
+   },
+   {
+    "file": "seed/learnloop-02-update-december-2025.txt",
+    "reason": "unknown"
+   }
+  ],
+  "discovery": [
+   {
+    "item": "demo/agrosense-issue-morning-data-gaps.md",
+    "applicable": [
+     "seed/vitallink-04-field-report-telemetry-fix.docx"
+    ],
+    "rejected": [
+     "seed/learnloop-03-engagement-report.md"
+    ]
+   }
+  ],
+  "warnings": [
+   {
+    "item": "demo/agrosense-idea-refrigerated-erickshaw.md",
+    "cemetery": "seed/greenhaul-03-pause-retrospective.docx",
+    "changed_since": "seed/hub-02-policy-update-ev-subsidy.md"
+   }
+  ],
+  "hidden_from": {
+   "founder": [
+    "seed/paykirana-06-private-angel-round-notes.md",
+    "seed/hub-04-mentor-council-notes.md",
+    "seed/paykirana-01-decision-northbank-api.md"
+   ]
+  }
+ }
+}
